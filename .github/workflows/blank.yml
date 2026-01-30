@@ -1,0 +1,41 @@
+## Polychase
+
+**Decentralized prediction market platform** – trade on the outcomes of real-world events using crypto.
+
+> "What will happen?" → bet on Yes/No or multi-outcome markets. Inspired by [Polymarket](https://polymarket.com).
+
+## ✨ Features (planned / in-progress)
+
+- Create binary & multi-outcome markets
+- Provide / remove liquidity (AMM or orderbook style?)
+- Trade shares (Yes/No tokens)
+- Resolution via optimistic oracle / community vote / admin
+- Real-time odds & volume charts
+- Wallet connection (MetaMask, WalletConnect, etc.)
+- Positions & portfolio dashboard
+
+## 🛠 Tech Stack
+
+- Smart Contracts: Solidity 0.8.27 + Foundry
+- Frontend: Next.js 15 (App Router) + TypeScript + Tailwind + wagmi + viem
+- Chain: Polygon (or Base / Arbitrum)
+- Oracle: [TODO – UMA / Chainlink Functions / custom]
+- Indexing: The Graph subgraph
+
+## Quick Start (local)
+
+```bash
+# Install Foundry (if not already)
+curl -L https://foundry.paradigm.xyz | bash
+foundryup
+
+# Install node deps (pnpm recommended)
+pnpm install
+
+# Compile & test contracts
+cd contracts
+forge test
+
+# Run frontend (dev mode)
+cd ../frontend
+pnpm dev
